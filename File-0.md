@@ -3,4 +3,4 @@
 Oh you want to learn cat file 0 huh? well LOOK CLOSELY AND I'M ONLY SAYING THIS ONCE.
 file 0 is a small process where you put in item data, cellphone data, genocide data, and room name and other things.
 if you wanna use it just go to it and for Toriel you choose Toriel's basement: Toriel Fight. and then press it. genociode toriel fight is Ruins: Kill count: 20 Training Dummy Killed. Toriel initial state. Change the items if you want. in general section put your kills and kill counts 20. your attack should be 20.
-so that's all! tell me on THIS LINK: https://www.tumblr.com/blog/floweystimemachne For help! 
+so that's all! tell me on THIS LINK: http://floweystimemachne.tumblr.com/ For help! 
